@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# MLflow stores its runs here on the machine that trains (not pushed)
+mlruns/
+mlflow.db
