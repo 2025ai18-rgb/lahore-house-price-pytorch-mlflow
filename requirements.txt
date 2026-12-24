@@ -1,8 +1,14 @@
+# Adding the PyTorch CPU package index for downloading CPU-compatible packages.
 --extra-index-url https://download.pytorch.org/whl/cpu
+
+# Used to create the interactive web application.
 streamlit
 torch
 optuna
+
+# Used to track machine learning experiments and model performance.
 mlflow
+# Used for data preprocessing, model training, and evaluation.
 scikit-learn==1.9.1
 pandas
 numpy
