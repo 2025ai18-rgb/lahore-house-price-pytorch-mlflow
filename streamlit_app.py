@@ -1,4 +1,4 @@
-"""Streamlit web app: Lahore House Price Predictor (uses the trained PyTorch MLP from Project 3)."""
+"""Streamlit web app: Lahore House Price Predictor (uses the trained PyTorch MLP from Project 3)"""
 import json
 
 import streamlit as st
