@@ -1,5 +1,4 @@
-"""
-Project 3: PyTorch + Optuna + MLflow - Lahore House Price Prediction
+"""Project 3: PyTorch + Optuna + MLflow - Lahore House Price Prediction
 --------------------------------------------------------------------
 - Trains a PyTorch MLP (neural network) for house price regression.
 - Optuna searches hyperparameters (layers, width, dropout, lr, weight decay, batch size).
