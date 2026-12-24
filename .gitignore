@@ -1,9 +1,12 @@
+# Ignoring Python cache files and compiled files.
 __pycache__/
 *.py[cod]
+# Ignoring virtual environment folders.
 .venv/
 venv/
+# Ignoring macOS system files.
 .DS_Store
 
-# MLflow stores its runs here on the machine that trains (not pushed)
+# Ignoring local MLflow experiment runs and database files.
 mlruns/
 mlflow.db
