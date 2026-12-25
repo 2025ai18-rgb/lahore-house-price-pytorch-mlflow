@@ -71,7 +71,7 @@ estimate from old listing data, not a market valuation.
 py -m pip install -r requirements.txt
 py project3_pytorch_mlflow.py --csv lahore_data.csv --trials 15 --epochs 40
 py -m mlflow ui --backend-store-uri sqlite:///mlflow.db     # then open http://localhost:5000
-py -m streamlit run streamlit_app.py                         # web app, opens at http://localhost:8501
+py -m streamlit run streamlit_app.py                         # web app: opens at http://localhost:8501
 ```
 Training takes several minutes on a normal laptop CPU. MLflow stores its runs in `mlflow.db` and `mlruns/` (created on the machine that runs the script, not included in this repo).
 
