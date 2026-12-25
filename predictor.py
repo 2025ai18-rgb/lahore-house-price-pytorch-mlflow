@@ -54,6 +54,7 @@ def get_options(model):
 
 
 def to_sqft(value, unit):
+    # Convert the given area into square feet
     return value * {"Marla": SQFT_PER_MARLA, "Kanal": SQFT_PER_KANAL, "Square feet": 1.0}[unit]
 
 
@@ -62,6 +63,7 @@ def predict_price(model, area_sqft, bedrooms, bathrooms, location, property_type
         "area": float(area_sqft), "bedrooms": int(bedrooms), "bathrooms": int(bathrooms),
         "location": location, "property_type": property_type,
     }])
+    # Apply preprocessing before price prediction
     x = model["prep"].transform(row).astype(np.float32)
     with torch.no_grad():
         pred_scaled = model["net"](torch.from_numpy(x)).item()
