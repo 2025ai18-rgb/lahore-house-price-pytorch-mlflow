@@ -1,6 +1,6 @@
 # Lahore House Price Prediction: PyTorch + Optuna + MLflow (Project 3)
 
-**Live web app:** *(paste the Streamlit link here after deploying)*
+*Live web app:* [Lahore House Price Predictor (PyTorch)](https://lahore-house-price-pytorch-mlflow-lksht55x2xmrvdvkmb7wnc.streamlit.app/)
 
 A PyTorch neural network (MLP) that predicts the sale price (PKR) of houses in Lahore.
 Hyperparameters are tuned with **Optuna**, and every trial and the final model are tracked
