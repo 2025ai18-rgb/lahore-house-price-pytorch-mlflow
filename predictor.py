@@ -1,4 +1,4 @@
-"""Helper functions for the web app: load the trained PyTorch MLP + preprocessing and predict prices."""
+""" Helper functions for the web app: load the trained PyTorch MLP + preprocessing and predict prices."""
 from pathlib import Path
 
 import joblib
